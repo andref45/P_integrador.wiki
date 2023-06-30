@@ -47,3 +47,6 @@ vi1535 (Abastecimiento (combustible-electricidad) utiliza con mayor frecuencia -
 vi1545 (Cuánto gastó por combustible o electricidad - Electricidad)
 vi1536 (Abastecimiento (combustible-electricidad) utiliza con mayor frecuencia - Gas)
 vi1546 (Cuánto gastó por combustible o electricidad - Gas)
+
+
+
